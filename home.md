@@ -6,7 +6,7 @@
 
 ## EN
 
-[From.deepseek-3FS.to.AI.Storage.md](https://github.com/wuhongsong/Ceph-Learn-Notes/blob/main/Distributed-Storage/en/From.deepseek-3FS.to.AI.Storage.md)
+[From deepseek-3FS to AI Storage.md](https://github.com/wuhongsong/Ceph-Learn-Notes/blob/main/Distributed-Storage/en/From.deepseek-3FS.to.AI.Storage.md)
 
 
 ## zh-cn
