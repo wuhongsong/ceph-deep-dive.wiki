@@ -15,13 +15,5 @@
 
 
 # Research For Ceph
-## papers
 
-- [Ceph: A Scalable, High-Performance Distributed File System](https://www.ssrc.ucsc.edu/Papers/weil-osdi06.pdf)
-- [File systems unfit as distributed storage backends: lessons from 10 years of Ceph evolution](https://dl.acm.org/doi/pdf/10.1145/3341301.3359656)
-
-## presentations
-
-## references
-
-- [Ceph: A Journey to 1 TiB/s](https://ceph.io/en/news/blog/2024/ceph-a-journey-to-1tibps/)
+[Here](https://github.com/wuhongsong/ceph-deep-dive/issues/7)
